@@ -7005,5 +7005,138 @@
 "study_days": 1
 }
 }
+},
+{
+"as_of": "2026-11-30",
+"total_answered": 7712,
+"total_correct": 5874,
+"users": {
+"fsinlao": {
+"answered": 7,
+"correct": 4,
+"last_study": "2026-11-06",
+"sessions": 1,
+"study_days": 1
+},
+"einel": {
+"answered": 0,
+"correct": 0,
+"last_study": "2026-11-27",
+"sessions": 0,
+"study_days": 1
+},
+"obortai": {
+"answered": 0,
+"correct": 0,
+"last_study": "2026-10-09",
+"sessions": 0,
+"study_days": 6
+},
+"oliver": {
+"answered": 1606,
+"correct": 1004,
+"last_study": "2026-11-29",
+"sessions": 135,
+"study_days": 63
+},
+"nancycalton": {
+"answered": 3,
+"correct": 2,
+"last_study": "2026-10-06",
+"sessions": 1,
+"study_days": 1
+},
+"maria llenado": {
+"answered": 23,
+"correct": 18,
+"last_study": "2026-09-02",
+"sessions": 1,
+"study_days": 2
+},
+"erica cha": {
+"answered": 3,
+"correct": 2,
+"last_study": "2026-10-05",
+"sessions": 1,
+"study_days": 1
+},
+"eloisa": {
+"answered": 0,
+"correct": 0,
+"last_study": "2026-10-01",
+"sessions": 0,
+"study_days": 1
+},
+"nhor jhane ganub": {
+"answered": 4873,
+"correct": 3952,
+"last_study": "2026-11-19",
+"sessions": 36,
+"study_days": 29
+},
+"rudy": {
+"answered": 14,
+"correct": 8,
+"last_study": "2026-09-01",
+"sessions": 1,
+"study_days": 3
+},
+"vino ruiz": {
+"answered": 1,
+"correct": 1,
+"last_study": "2026-10-01",
+"sessions": 1,
+"study_days": 1
+},
+"jocelyn": {
+"answered": 415,
+"correct": 288,
+"last_study": "2026-11-20",
+"sessions": 27,
+"study_days": 13
+},
+"danielle baradas": {
+"answered": 28,
+"correct": 24,
+"last_study": "2026-11-18",
+"sessions": 4,
+"study_days": 4
+},
+"lynda soohoo": {
+"answered": 45,
+"correct": 30,
+"last_study": "2026-10-17",
+"sessions": 5,
+"study_days": 4
+},
+"cchutuape": {
+"answered": 455,
+"correct": 386,
+"last_study": "2026-11-29",
+"sessions": 11,
+"study_days": 6
+},
+"ronald": {
+"answered": 39,
+"correct": 26,
+"last_study": "2026-11-22",
+"sessions": 1,
+"study_days": 1
+},
+"reyb": {
+"answered": 2,
+"correct": 0,
+"last_study": "2026-11-22",
+"sessions": 1,
+"study_days": 1
+},
+"rizalina dela cruz": {
+"answered": 198,
+"correct": 129,
+"last_study": "2026-11-27",
+"sessions": 11,
+"study_days": 8
+}
+}
 }
 ]
