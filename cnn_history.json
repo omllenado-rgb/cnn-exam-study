@@ -7141,8 +7141,8 @@
 },
 {
 "as_of": "2026-12-07",
-"total_answered": 8181,
-"total_correct": 6316,
+"total_answered": 8066,
+"total_correct": 6238,
 "users": {
 "fsinlao": {
 "answered": 7,
@@ -7151,47 +7151,12 @@
 "sessions": 1,
 "study_days": 1
 },
-"einel": {
-"answered": 0,
-"correct": 0,
-"last_study": "2026-11-27",
-"sessions": 0,
-"study_days": 1
-},
-"obortai": {
-"answered": 0,
-"correct": 0,
-"last_study": "2026-10-09",
-"sessions": 0,
-"study_days": 6
-},
 "oliver": {
 "answered": 1930,
 "correct": 1328,
 "last_study": "2026-12-03",
 "sessions": 136,
 "study_days": 64
-},
-"nancycalton": {
-"answered": 3,
-"correct": 2,
-"last_study": "2026-10-06",
-"sessions": 1,
-"study_days": 1
-},
-"maria llenado": {
-"answered": 23,
-"correct": 18,
-"last_study": "2026-09-02",
-"sessions": 1,
-"study_days": 2
-},
-"erica cha": {
-"answered": 3,
-"correct": 2,
-"last_study": "2026-10-05",
-"sessions": 1,
-"study_days": 1
 },
 "eloisa": {
 "answered": 0,
@@ -7235,33 +7200,12 @@
 "sessions": 4,
 "study_days": 4
 },
-"lynda soohoo": {
-"answered": 45,
-"correct": 30,
-"last_study": "2026-10-17",
-"sessions": 5,
-"study_days": 4
-},
-"ronald": {
-"answered": 39,
-"correct": 26,
-"last_study": "2026-11-22",
-"sessions": 1,
-"study_days": 1
-},
 "cchutuape": {
 "answered": 600,
 "correct": 504,
 "last_study": "2026-12-03",
 "sessions": 14,
 "study_days": 9
-},
-"reyb": {
-"answered": 2,
-"correct": 0,
-"last_study": "2026-11-22",
-"sessions": 1,
-"study_days": 1
 },
 "rizalina dela cruz": {
 "answered": 198,
