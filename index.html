@@ -746,7 +746,7 @@
    build token differs from the remembered one (real update). First visit stores
    and moves on. */
 (function(){
-  var V = "1329x", S = "Nov 22 7";
+  var V = "1330x", S = "Dec 10 1";
   try {
     var seen = localStorage.getItem('cnn_app_build');
     if(!seen){ localStorage.setItem('cnn_app_build', V); }
@@ -1004,9 +1004,9 @@ function saveCE(){
   const p = window.userProgress || {};
   p.ce_hours = lt; p.ce_hours_window = w2; p.ce_source = src || null;
   p.ce_updated = new Date().toISOString();
-  saveProgress();
-  closeCE();
-  renderTrackers();
+  try { saveProgress(); }
+  catch(e){ msg.textContent = 'CE saved on this device — it will sync when the connection is back.'; }
+  finally { closeCE(); renderTrackers(); }   // the modal must never strand itself on a sync hiccup (Dec 10: stuck-open fix)
 }
 function cePromptNeeded(p){
   if(!p || p.ce_hours === undefined || p.ce_hours === null) return true;
