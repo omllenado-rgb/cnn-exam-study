@@ -708,6 +708,11 @@
         </div>
         <div id="logBreakdown" class="muted" style="margin-top:10px"></div>
       </div>
+      <div class="card" style="border-left:4px solid var(--violet)">
+        <h2>Recent 300</h2>
+        <p class="muted" style="margin-bottom:8px">Accuracy over your most recent answered questions (up to 300), built from the daily progress audit.</p>
+        <div id="tRecent300"></div>
+      </div>
       <div class="card">
         <h2>Accuracy by Topic</h2>
         <div id="tTopicBars"></div>
@@ -746,7 +751,7 @@
    build token differs from the remembered one (real update). First visit stores
    and moves on. */
 (function(){
-  var V = "1330x", S = "Dec 10 1";
+  var V = "1331a", S = "Dec 21 r300";
   try {
     var seen = localStorage.getItem('cnn_app_build');
     if(!seen){ localStorage.setItem('cnn_app_build', V); }
@@ -2651,6 +2656,16 @@ function renderTrackers(){
   document.getElementById('tAnswered').textContent=p.answered||0;
   document.getElementById('tCorrect').textContent=p.correct||0;
   document.getElementById('tAcc').textContent=p.answered?Math.round((p.correct||0)/p.answered*100)+'%':'0%';
+  // Recent 300 (weekly audit injects topic_stats.recent300 = {pct, ok, tot, asof})
+    const r3=(p.topic_stats||{}).recent300, tR3=document.getElementById('tRecent300');
+    if(r3 && r3.tot>0){
+      tR3.innerHTML='<div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap">'
+        +'<div style="font-size:30px;font-weight:800">'+Math.round(r3.pct)+'%</div>'
+        +'<div class="muted" style="font-size:12px">'+r3.ok+' of the last '+r3.tot+' answered</div></div>'
+        +'<div class="muted" style="font-size:11px;margin-top:2px">As of '+r3.asof+'.</div>';
+    } else {
+      tR3.innerHTML='<p class="muted">Not built yet. It appears after the next progress-audit run.</p>';
+    }
   // Study time
   const todaySec = p.today_seconds||0;
   const totalSec = p.study_seconds||0;
